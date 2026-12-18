@@ -5,6 +5,10 @@
 [![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/ashu-tosh-kumar/Wox.Plugin.eDict?style=flat-square&label=openssf%20scorecard)](https://scorecard.dev/viewer/?uri=github.com/ashu-tosh-kumar/Wox.Plugin.eDict)
 <!-- OpenSSF Best Practices: register at https://www.bestpractices.dev/en/projects/new then add: [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/PROJECT_ID/badge)](https://www.bestpractices.dev/projects/PROJECT_ID) -->
 
+> **Archived project:** This repository is no longer maintained. It remains available
+> for reference and as-is use, but issues and pull requests are not being accepted,
+> and no further updates or security fixes are planned.
+
 - [Easy Dictionary](#easy-dictionary)
   - [Contributions](#contributions)
   - [Installation Instructions](#installation-instructions)
